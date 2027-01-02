@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="zh-HK"><head><meta charset="utf-8"><!--ROOM30_LOCAL-->
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#082721"><meta name="robots" content="noindex"><title>試玩版 · 香江駿影　|　香港賽馬世界　5.2</title>
+<meta name="description" content="經營自己的馬房，為每匹馬安排操練與照料。從沙田日馬到跑馬地夜馬，親自策騎，跟朋友同場較量。">
+<meta name="application-name" content="香江駿影">
+<meta name="apple-mobile-web-app-title" content="香江駿影">
+<link rel="icon" type="image/png" sizes="48x48" href="./assets/brand50_icon48-9a822a10e39fc0c0.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/brand50_icon180-47a0ec3288afd801.png">
+<link rel="manifest" href="./assets/brand50_site-f383dc316fa51db5.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_HK">
+<meta property="og:site_name" content="LawLaiPlay">
+<meta property="og:title" content="香江駿影｜香港賽馬世界">
+<meta property="og:description" content="經營自己的馬房，為每匹馬安排操練與照料。從沙田日馬到跑馬地夜馬，親自策騎，跟朋友同場較量。">
+<meta property="og:url" content="https://dickylaw.github.io/turf-play/">
+<meta property="og:image" content="https://dickylaw.github.io/turf-play/assets/brand50_share-3041d8024b19207a.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="《香江駿影》遊戲畫面，騎師在跑馬地夜馬沿草地直路追趕馬群。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="香江駿影｜香港賽馬世界">
+<meta name="twitter:description" content="經營自己的馬房，為每匹馬安排操練與照料。從沙田日馬到跑馬地夜馬，親自策騎，跟朋友同場較量。">
+<meta name="twitter:image" content="https://dickylaw.github.io/turf-play/assets/brand50_share-3041d8024b19207a.jpg">
+<meta name="twitter:image:alt" content="《香江駿影》遊戲畫面，騎師在跑馬地夜馬沿草地直路追趕馬群。">
+<link rel="stylesheet" href="./assets/turf-a38fac82220894f5.css">
+<link rel="preload" href="./assets/turf-3a0c1f612b65a3c6.js" as="script">
+<link rel="preload" href="./assets/HKTitle-987b5dcd060b5c81.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!/(?:^#|&)(?:new|skills)=[1-9]/.test(location.hash)){const a=document.createElement("link");a.rel="preload";a.as="image";a.href="./assets/trees-696d1a041b16e931.webp";document.head.appendChild(a)}</script></head>
+<body data-page="home">
+<canvas id="world" aria-label="沙田馬場"></canvas>
+<main id="menu" class="screen" data-view="title">
+<header class="line"><b class="brand"><svg class="horsemark" viewBox="0 0 72 54" fill="currentColor" stroke="none" aria-hidden="true">
+<path d="M1 43C21 37 19 7 45 9L51 3l-1 8 5-4-1 8 14 17-1 6-6 2-9-5c-6-.7-9-1.7-13-5-7 6-10 14-12 24-1-13 3-25 15-32-4.8 10.1 8.1 9.7 11 11l8.3 4.4 3.8-1.4.2-3.2L51 16l1-4-5 3 1-6-3 3C25 10 25 40 1 43Z"/><path d="M1 28C17 27 15 4 41 5 23 7 24 28 1 28ZM0 20C12 15 14 1 33 1 18 5 16 20 0 20ZM49 19l6 2-2 2-4-2Z"/>
+</svg><span>沙田 · 跑馬地</span></b><button data-start="home" id="back31" type="button"></button><div class="row">
+<button id="light" title="切換日馬與夜馬">日馬</button><button id="quality" aria-haspopup="dialog" title="畫質設定">自動</button>
+<button id="fx" type="button" aria-haspopup="dialog" title="音效設定">音效關</button><button id="full" title="全螢幕" aria-label="全螢幕"><svg viewBox="0 0 22 22" width="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2h6m6 0h6v6m0 6v6h-6m-6 0H2v-6"/></svg></button>
+</div></header>
+<div id="front31"></div>
+<div id="horseLabel"><span id="bibLabel">–</span><div><div>SHA TIN　 /　 1,200 M</div><b id="me">出賽馬</b></div></div>
+<footer class="line"><span class="edition31"><span>v5.2</span><button id="noticeButton41" type="button" data-policy41="privacy" aria-haspopup="dialog">私隱與條款</button><small class="sim41">模擬彩池不涉及真金錢</small></span><button id="guide">玩法說明</button></footer>
+<button hidden id="book">馬季紀錄</button>
+</main>
+<main class="screen" id="desk" hidden>
+<section id="room28" hidden></section>
+<div id="yardPane"><div class="yName"></div><div id="yFoot"></div></div>
+<div id="deskHeader" class="line"></div>
+<div id="sheet"><div id="sheethead"></div><div id="body15"></div><div id="foot15"></div></div>
+</main>
+<input type="file" accept=".json,application/json" id="restore15" hidden>
+<main id="summary" class="screen" hidden></main>
+<div id="ask15" class="overlay" hidden></div>
+<div hidden><button id="study"></button><button id="edit"></button><button id="entry"></button></div>
+
+<main id="walk" class="screen" hidden>
+<div id="rideBar" class="line" hidden><strong id="rideLabel"></strong><button id="rideEnd">結束巡遊</button></div>
+<header class="line">
+<div class="row"><button data-go="home">‹ 返回</button><strong>沙田馬場</strong></div>
+<div class="row"><button id="tourVenue38">轉沙田</button><button id="tourLight"></button><button id="seed" title="刷新場地細節"></button><button id="camPause">暫停</button></div>
+</header>
+<footer>
+<div class="line"><div><div class="kicker" id="placeNo"></div><h2 id="placeName"></h2></div><div id="zoomBar" class="row"><button id="glide" title="自動巡遊兩個馬場">▶ 巡遊</button><button id="out">−</button><button id="in">＋</button><button id="centre">復位</button></div></div>
+<div class="line"><div class="row" id="marks"></div><small>拖動旋轉　·　雙指縮放</small></div>
+</footer></main>
+<main id="studyUI" class="screen" hidden>
+<header class="line"><div class="row"><button data-go="home">‹ 返回</button><strong id="studtitle">騎姿對照</strong></div><div class="row"><button id="prior">‹</button><span id="studname"></span><button id="next">›</button></div></header>
+<footer><div class="line"><span class="hint">拖動旋轉　·　雙指縮放</span><div class="row"><button id="far">−</button><button id="near">＋</button><button id="reset">復位</button></div></div>
+<div class="line"><nav id="gaits" class="row"><button data-g="Stand">站立</button><button data-g="Walk">慢步</button><button data-g="Trot">快步</button><button data-g="Canter">慢跑</button><button data-g="Gallop">飛馳</button></nav>
+<div class="row"><button id="speed">0.5×</button><button id="hold">暫停</button></div></div></footer>
+</main>
+<main class="screen" id="hud" hidden><div id="mud15" aria-hidden="true"></div>
+<div id="band" class="line">
+<div class="row"><button data-go="home" aria-label="返回">‹<span class="wide"> 返回</span></button>
+<div id="pos"><b id="position">–</b><small id="fieldCount15">/8</small></div><div class="metrics"><b id="remain">6.0</b><span class="unit162">化郎</span> <span class="vel"><b id="velocity">62</b> km/h</span></div></div>
+<div id="mid"><div class="line"><span id="mode">策騎</span><b id="racer"></b><time id="clock"></time></div><div class="progress"><div id="prog"></div><i class="gates162"></i></div></div>
+<div class="row"><button id="raceFx43" type="button" aria-label="音效" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="playing43" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path class="muted43" d="m16 10 5 5m0-5-5 5"/></svg></button><select id="camera" aria-label="切換鏡頭"><option value="fpv">第一身</option><option value="tv">導播</option><option value="chase">追蹤</option><option value="track27">並跑</option><option value="sky">高空</option><option value="side">場邊</option><option value="stand">看台</option></select>
+<button id="pause">暫停</button></div>
+</div>
+<div id="order" class="row"></div>
+<div id="tag"></div>
+<div id="radar">
+<canvas id="map" width="240" height="254"></canvas>
+</div>
+<div id="queue" hidden><button data-act="cancel"></button></div><div id="info" role="status"></div>
+<div id="count"></div>
+<aside id="raceStatus20" hidden>
+ <div class="mounted20"><span id="style20"></span><b id="trait20"></b><button type="button" id="runner11" aria-expanded="false" aria-controls="inRace11" aria-label="查看坐騎能力"></button><button id="coach20" aria-pressed="true">提示 開</button></div>
+ <div class="meter20"><label>體力</label><div class="progress"><div id="bar"></div><i id="need20"></i></div><b id="fuel">100</b></div>
+ <div class="meter20" id="spirit20"><label>鬥心</label><div class="progress"><div id="grit20"></div></div><b id="gritN20">50</b></div>
+ <div id="forecast20"></div>
+ <div id="inRace11" hidden>
+  <span>速度 <b data-skill="pace"></b></span><span>耐力 <b data-skill="stamina"></b></span>
+  <span>爆發 <b data-skill="burst"></b></span><span>出閘 <b data-skill="gate"></b></span>
+ </div>
+</aside>
+<div id="signal20" hidden><div id="flare20"></div><div id="draft20"></div><div id="glance20"></div></div>
+<div id="manual">
+ <div id="drive20" class="grip">
+  <div class="row leftcap20"><b><span id="lane">–</span> <span id="laneUnit15">疊</span></b><button id="toggle20" aria-pressed="false" aria-label="切換按住或點選操作"><span>按住</span><span>點選</span></button></div>
+  <div id="move">
+    <button data-act="outer" aria-label="外移">◀ 外移<small id="outside"></small></button>
+    <button data-act="inner" aria-label="內移">內移 ▶<small id="inside"></small></button>
+    <button id="cruise20" data-act="settle" aria-pressed="true" aria-label="鬆韁收手，回到跟勢">跟勢<small>自然步速</small></button>
+    <button id="rein" data-act="rein" aria-label="拉韁減速" aria-pressed="false">拉韁<small id="reinHint">收慢</small></button>
+    <button id="ride" data-act="ride" aria-label="全力推騎" aria-pressed="false">推騎<small id="rideHint">全力</small></button>
+    <button id="soft20" data-act="light" aria-label="輕推" aria-pressed="false">輕推<small>逐步加速</small></button>
+  </div>
+ </div>
+ <div class="grip" id="pace">
+  <div id="circle20"><button id="whip" data-act="whip" aria-label="揮鞭，點按加速"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26l7-7 2 2-7 7ZM12 20 25 7l2-4 2 2-4 2M4 14Q4 7 13 4M9 14q1-5 5-5"/></svg><span>揮鞭<small id="whipHint">點按加速</small></span></button></div>
+ </div>
+</div>
+<button id="retryAt" hidden>由此試跑</button><div id="practiceCue" hidden></div><div id="transport"><input type="range" id="scrub" min="0" max="1000" aria-label="重播位置">
+<div class="line"><div class="row"><button id="back" hidden>賽果</button><button id="riverJump">河畔</button><button id="bendJump">入彎</button><button id="jump">最後兩化郎</button><button id="last100">最後半化郎</button><button id="take" class="hot">接手策騎</button></div><div class="row"><button id="tvClean">轉播畫面</button><button id="rate">1×</button><button id="photo">終點</button></div></div>
+</div>
+</main>
+<div class="screen" id="air" hidden>
+<div id="topbug"><b id="rnum">–</b><div><strong>沙田　<span>SHA TIN</span></strong><small>草地　1,200 米</small></div><div id="tvTiming"><b id="tvDist"></b><time id="tvClock"></time></div></div>
+<button id="returnTv">顯示操作</button>
+<div id="score"><span id="airMode">觀賽</span><div id="tvField"></div></div>
+</div>
+<div id="photoUI" hidden><canvas id="film" hidden></canvas><div class="finishLine"></div><header class="line"><button data-go="results">‹ 賽果</button><div class="row" id="switchPhoto"><button id="freeze">終點定格</button><button id="strip">掃描相</button></div><div class="row"><button id="mag">放大</button><button data-go="replay">重播</button></div></header><div class="readout"><b id="photoTime"></b><small id="delta"></small></div><span id="scanStatus"></span><footer><div id="photoFocus" class="row"></div><div class="line"><button id="minus">− 0.01 秒</button><input id="photoScrub" type="range" aria-label="終點時間" step="0.001"><button id="plus">＋ 0.01 秒</button></div></footer></div>
+<div class="overlay" id="dialog" hidden><section class="paper">
+<div id="overline" class="kicker"></div><div class="line"><h2 id="dialogTitle"></h2><button id="close" aria-label="關閉" class="close37">×</button></div>
+<div id="dialogBody"></div>
+<div class="row" id="extras"></div>
+</section></div>
+<div id="studio" hidden><div class="line"><button id="cancel">‹ 返回</button><span>出賽馬造型</span><button id="apply" class="hot" disabled>套用並返回</button></div></div>
+<div id="load"><svg class="horsemark" viewBox="0 0 72 54" fill="currentColor" stroke="none" aria-hidden="true">
+<path d="M1 43C21 37 19 7 45 9L51 3l-1 8 5-4-1 8 14 17-1 6-6 2-9-5c-6-.7-9-1.7-13-5-7 6-10 14-12 24-1-13 3-25 15-32-4.8 10.1 8.1 9.7 11 11l8.3 4.4 3.8-1.4.2-3.2L51 16l1-4-5 3 1-6-3 3C25 10 25 40 1 43Z"/><path d="M1 28C17 27 15 4 41 5 23 7 24 28 1 28ZM0 20C12 15 14 1 33 1 18 5 16 20 0 20ZM49 19l6 2-2 2-4-2Z"/>
+</svg><b>香江駿影</b><small>HONG KONG TURF　 /　5.2</small><div class="progress"><div id="loaded"></div></div><div id="loading">建造沙田馬場</div><button id="retry" hidden>改用輕量版</button><div hidden id="fallback41"><button type="button" id="accountOnly41" aria-haspopup="dialog">管理帳戶</button><button type="button" data-policy41="privacy" aria-haspopup="dialog">私隱與條款</button></div></div>
+<div id="notice" role="status"></div>
+<script src="./assets/turf-3a0c1f612b65a3c6.js" onerror="document.getElementById('loading').textContent='未能載入遊戲，請檢查網絡';var b=document.getElementById('retry');b.hidden=false;b.textContent='重新載入';b.onclick=function(){location.reload()}"></script></body></html>
